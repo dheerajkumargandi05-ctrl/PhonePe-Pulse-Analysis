@@ -29,7 +29,7 @@ The primary goal is to transform raw JSON data into meaningful business insights
 
 ## 📊 Dataset
 
-- **Source:** PhonePe Pulse Public Dataset (GitHub).
+- **Source:** PhonePe Pulse Public Dataset (GitHub: https://github.com/Phonepe/pulse.git).
 - **Data Format:** JSON.
 - **Analysis Period:** 2018 – 2026 Q2.
 - **Data Processing:** Extracted and transformed into tabular format using Python and Pandas.
