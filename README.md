@@ -1,261 +1,114 @@
-📱 PhonePe Pulse Analysis
+# 📱 PhonePe Pulse Analysis
 
-An end-to-end data analytics project focused on analyzing India's digital payment ecosystem using PhonePe Pulse data. The project involves JSON data extraction, data transformation, SQL database integration using SQLAlchemy, and interactive Power BI dashboards to uncover transaction trends, user growth, merchant adoption, and regional payment insights.
+An end-to-end data analytics project focused on analyzing India's digital payment ecosystem, transaction trends, user growth, merchant adoption, and regional payment performance using Python, SQL, SQLAlchemy, and Power BI.
 
-🎯 Project Overview
 
-This project focuses on exploring India's digital payment landscape through the PhonePe Pulse dataset.
+## 🎯 Project Overview
 
-The project starts with extracting raw JSON data and transforming it into structured tabular formats using Python and Pandas. The processed datasets are then loaded into SQL database tables using SQLAlchemy for structured data storage and management.
+This project focuses on analyzing PhonePe Pulse data to understand the growth and patterns of digital payments across India.
 
-Finally, Power BI is used to develop interactive dashboards that provide insights into digital transactions, registered users, merchant growth, and state-wise and district-wise performance across India.
+The project involves extracting raw JSON data, transforming it into structured tabular formats using Python and Pandas, and loading the processed datasets into SQL database tables using SQLAlchemy.
 
-The primary goal is to transform raw JSON data into meaningful business insights and understand the growth and distribution of digital payments across different regions of India.
+The analysis covers transaction performance, user registration, merchant growth, and state-wise and district-wise digital payment trends through interactive Power BI dashboards.
 
-🎯 Project Objectives
+The primary goal is to transform raw JSON data into meaningful business insights to understand digital payment adoption and regional performance across India.
 
-Extract transaction, user, and merchant data from JSON files.
 
-Transform nested JSON data into structured tabular formats.
+## 🎯 Project Objectives
 
-Perform data processing and manipulation using Python and Pandas.
+- Extract transaction, user, and merchant data from JSON files.
+- Transform nested JSON data into structured tabular formats.
+- Perform data cleaning and manipulation using Python and Pandas.
+- Establish database connectivity using SQLAlchemy.
+- Store transformed datasets in SQL database tables.
+- Analyze transaction trends and transaction amounts.
+- Evaluate user registration and merchant growth.
+- Identify top-performing states and districts.
+- Develop interactive Power BI dashboards to generate business insights.
 
-Establish database connectivity using SQLAlchemy.
 
-Store transformed datasets in SQL database tables.
+## 📊 Dataset
 
-Analyze transaction trends and digital payment growth.
+- **Source:** PhonePe Pulse Public Dataset (GitHub).
+- **Data Format:** JSON.
+- **Analysis Period:** 2018 – 2026 Q2.
+- **Data Processing:** Extracted and transformed into tabular format using Python and Pandas.
+- **Database:** SQL.
 
-Evaluate state-wise and district-wise user and merchant distribution.
+**Key Features:**
+  - State
+  - District
+  - Year
+  - Quarter
+  - Transaction Type
+  - Transaction Count
+  - Transaction Amount
+  - Registered Users
+  - Registered Merchants
 
-Develop interactive Power BI dashboards for business analysis.
 
-Identify regional digital payment patterns and growth opportunities.
+## 🛠️ Tools & Technologies
 
-📊 Dataset
+| Tool | Purpose |
+|---|---|
+| VS Code | Development environment |
+| Python | JSON data extraction and processing |
+| Pandas | Data cleaning and transformation |
+| JSON | Raw data source |
+| SQLAlchemy | Python-to-SQL database connectivity |
+| SQL | Data storage and querying |
+| Power BI | Interactive dashboard development |
+| DAX | KPI calculations and growth analysis |
 
-Source: PhonePe Pulse Public Dataset (JSON files).
+## 🔍 Methodology
 
-Data Format: JSON.
+**1. Data Extraction**
+- Extracted raw JSON files from the PhonePe Pulse dataset.
+- Explored nested JSON structures.
+- Retrieved transaction, user, and merchant information.
 
-Data Processing: Extracted and transformed into tabular datasets using Python and Pandas.
+**2. Data Transformation**
+- Converted nested JSON data into structured tabular formats.
+- Used Python and Pandas for data manipulation.
+- Organized extracted information into analysis-ready datasets.
 
-Database: SQL.
+**3. SQL Database Integration**
+- Established database connectivity between Python and SQL using SQLAlchemy.
+- Loaded transformed datasets into SQL database tables.
+- Organized data for structured storage and further analysis.
 
-Analysis Period: 2018 – 2026 Q2.
+**4. PhonePe Pulse Analysis**
+- Analyzed transaction counts and transaction amounts.
+- Evaluated yearly and quarterly transaction trends.
+- Examined user registration and merchant growth.
+- Identified top-performing states and districts.
+- Compared cumulative totals with yearly additions and growth percentages.
 
-Key Features:
+**5. Data Visualization**
+- Developed five interactive Power BI dashboard pages.
+- Created KPI cards, bar charts, donut charts, tables, and geographical maps.
+- Implemented state and district slicers for dynamic analysis.
+- Used DAX measures to calculate business metrics and growth percentages.
 
-State
+## 💡 Key Insights
 
-District
+The analysis focuses on identifying insights related to:
 
-Year
+- Digital transaction growth and transaction amount across India.
+- Distribution of transactions across P2P, Retail, and Utility categories.
+- State-wise and district-wise transaction performance.
+- Growth in registered users and merchant adoption.
+- Top-performing states and districts based on users and merchants.
+- Yearly and cumulative growth trends in digital payment activities.
 
-Quarter
+## Screenshots
 
-Transaction Type
+**Home – Overall Insights:** https://github.com/dheerajkumargandi05-ctrl/PhonePe-Pulse-Analysis/blob/main/Home.png
 
-Transaction Count
+**Transaction Analysis:** (https://github.com/dheerajkumargandi05-ctrl/PhonePe-Pulse-Analysis/blob/main/Transaction.png)
 
-Transaction Amount
+**User Analysis:** https://github.com/dheerajkumargandi05-ctrl/PhonePe-Pulse-Analysis/blob/main/User.png
 
-Registered Users
+**Merchant Analysis:** https://github.com/dheerajkumargandi05-ctrl/PhonePe-Pulse-Analysis/blob/main/Merchant.png
 
-Registered Merchants
-
-🛠️ Tools & Technologies
-
-Tool
-
-Purpose
-
-VS Code
-
-Development environment
-
-Python
-
-JSON extraction and data processing
-
-Pandas
-
-Data cleaning and transformation
-
-JSON
-
-Raw data extraction source
-
-SQLAlchemy
-
-Python-to-SQL database connectivity
-
-SQL
-
-Data storage and querying
-
-Microsoft Power BI
-
-Interactive dashboard development
-
-DAX
-
-Measures, KPIs, and growth calculations
-
-Data Modeling
-
-Relationships and filter management
-
-🔍 Methodology
-
-1. JSON Data Extraction
-
-Extracted raw JSON files from the PhonePe Pulse dataset.
-
-Explored the nested JSON structure.
-
-Retrieved transaction, user, and merchant information.
-
-2. Data Transformation
-
-Converted nested JSON data into structured tabular formats.
-
-Used Python and Pandas for data manipulation.
-
-Organized the extracted information into analysis-ready datasets.
-
-3. SQL Database Integration
-
-Established database connectivity between Python and SQL using SQLAlchemy.
-
-Loaded the transformed datasets into SQL database tables.
-
-Organized data for structured storage and further analysis.
-
-4. Data Analysis
-
-Analyzed transaction counts and transaction amounts.
-
-Evaluated yearly and quarterly transaction trends.
-
-Examined user registration and merchant growth.
-
-Identified top-performing states and districts.
-
-Compared cumulative totals with yearly additions.
-
-5. Power BI Dashboard Development
-
-Connected structured data for dashboard development.
-
-Created DAX measures and calculated KPIs.
-
-Developed interactive charts, tables, and geographical maps.
-
-Implemented state and district slicers.
-
-Designed five interactive dashboard pages for detailed analysis.
-
-📊 Dashboard Pages
-
-1. Home – Overall Insights
-
-Analyzed 50.71M registered merchants and 711.65M registered users.
-
-Tracked 38.66 billion transactions.
-
-Monitored total transaction amount of approximately ₹45.496 trillion.
-
-Evaluated average transaction amount of ₹1.177K.
-
-Visualized yearly growth trends and state-wise performance.
-
-Implemented interactive geographical maps and filters.
-
-2. Transaction Analysis
-
-Analyzed transaction counts and transaction amounts across different years.
-
-Compared P2P, Retail, and Utility transaction categories.
-
-Identified the top 10 states and districts by transaction volume.
-
-Evaluated state-wise transaction performance.
-
-Explored yearly transaction trends.
-
-3. User Analysis
-
-Analyzed registered user growth, reaching approximately 711.65M.
-
-Evaluated state-wise and district-wise user distribution.
-
-Identified the top 10 states and districts based on registered users.
-
-Explored regional digital payment adoption patterns.
-
-4. Merchant Analysis
-
-Analyzed registered merchant growth, reaching approximately 50.71M.
-
-Compared yearly merchant registration trends.
-
-Identified the top 10 states and districts based on registered merchants.
-
-Evaluated regional merchant adoption patterns.
-
-5. Info – Detailed Growth Analysis
-
-Analyzed yearly and cumulative merchant registration.
-
-Evaluated yearly and cumulative user registration.
-
-Examined transaction counts and transaction amounts.
-
-Calculated yearly additions and growth percentages.
-
-Compared historical performance across different years.
-
-Displayed average merchant, user, and transaction growth indicators.
-
-💡 Key Insights
-
-The dashboard highlights the following findings:
-
-Digital Payment Activity: Approximately 38.66 billion transactions were recorded, with a total transaction amount of ₹45.496 trillion.
-
-User Adoption: Registered users reached approximately 711.65M.
-
-Merchant Adoption: Registered merchants reached approximately 50.71M.
-
-Transaction Categories: Retail contributed approximately 63.86% of total transactions, followed by P2P at 30.75% and Utility at 5.39%.
-
-Regional Performance: State-wise and district-wise comparisons highlight differences in transaction activity, user adoption, and merchant registrations.
-
-Growth Trends: Yearly and cumulative comparisons provide insights into the development of India's digital payment ecosystem.
-
-📈 Business Recommendations
-
-Based on the analysis, potential business recommendations include:
-
-Focus on regions with lower digital payment adoption to expand service reach.
-
-Strengthen merchant onboarding in regions with growth opportunities.
-
-Analyze transaction behavior to understand customer payment preferences.
-
-Identify high-performing districts for targeted business expansion.
-
-Monitor yearly user and merchant growth to evaluate market penetration.
-
-Use regional transaction trends to support data-driven business strategies.
-
-📅 Dataset Coverage & Notes
-
-Analysis Period: 2018 – 2026 Q2.
-
-The dataset contains cumulative year-end totals along with yearly additions.
-
-2018 is considered the baseline year; therefore, yearly additions and growth percentages are zero.
-
-The analysis includes data up to the second quarter of 2026.
+**Info – Detailed Growth Analysis:** https://github.com/dheerajkumargandi05-ctrl/PhonePe-Pulse-Analysis/blob/main/Info.png
